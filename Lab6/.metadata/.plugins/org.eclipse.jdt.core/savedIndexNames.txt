@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+C:\Users\Acer\Documents\Lab6\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+1886903050.index
+2431625339.index
+47783319.index

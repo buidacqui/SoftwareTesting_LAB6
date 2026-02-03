@@ -1,0 +1,24 @@
+package demo;
+
+import static org.junit.Assert.assertEquals;
+import org.junit.Test;
+
+public class AirthematicTest {
+
+    private String message = "Fpoly exception";
+    private JUnitMessage junitMessage = new JUnitMessage(message);
+
+    // Test bắt ngoại lệ chia cho 0
+    @Test(expected = ArithmeticException.class)
+    public void testJunitMessageException() {
+        junitMessage.printMessage();
+    }
+
+    // Test kiểm tra nội dung chuỗi
+    @Test
+    public void testJunitHiMessage() {
+        String expected = "Hi!Fpoly exception";
+        String actual = junitMessage.printHiMessage();
+        assertEquals(expected, actual);
+    }
+}
